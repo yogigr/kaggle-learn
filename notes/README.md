@@ -1,0 +1,16 @@
+# Kaggle Cheat Sheets
+
+Learn ML with Kaggle, note down each course concisely. Quick search: `rg "keyword" notes/`.
+
+## Courses
+
+| #  | Course                   | File                        | Status   |
+|----|--------------------------|-----------------------------|----------|
+| 01 | Python                   | [01-python.md](01-python.md) | Complete |
+| 02 | Intro to Machine Learning | _todo_                     | —        |
+
+## Format
+
+- One `.md` file per course, `##` per official lesson.
+- Concise key points + short code snippets.
+- `## Gotchas` at the end of each file for common mistakes.
