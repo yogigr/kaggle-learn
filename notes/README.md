@@ -8,6 +8,7 @@ Learn ML with Kaggle, note down each course concisely. Quick search: `rg "keywor
 |----|--------------------------|-----------------------------|----------|
 | 01 | Python                   | [01-python.md](01-python.md) | Complete |
 | 02 | Intro to Machine Learning | [02-intro-to-ml.md](02-intro-to-ml.md) | Complete |
+| 03 | Pandas                    | [03-pandas.md](03-pandas.md) | Complete |
 
 ## Format
 
